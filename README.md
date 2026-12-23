@@ -22,6 +22,14 @@ A source-linked, machine-readable distribution of NoLimitsAI's public model cata
 
 Unknown values remain `null`. No unknown price or capability is converted to zero or `supported`.
 
+## Public static data and documentation
+
+- Interactive documentation: https://vainlyy.github.io/nolimitsai-model-graph/
+- Graph JSON: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/graph.json
+- Graph CSV: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/graph.csv
+- Workload-cost JSON: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/workload-costs.json
+- Workload-cost CSV: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/workload-costs.csv
+
 ## Current canonical resources
 
 - Published rates: https://nolimitsai.net/pricing

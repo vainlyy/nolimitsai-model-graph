@@ -1,0 +1,11 @@
+# NoLimitsAI Model Pricing and Capability Graph
+
+> Operated by NoLimitsAI. Commercial interest; not independent endorsement. Pricing and capability data come from the dated NoLimitsAI public catalog. Workload figures are illustrative arithmetic estimates, not observed bills.
+
+- Documentation: https://vainlyy.github.io/nolimitsai-model-graph/
+- Repository: https://github.com/vainlyy/nolimitsai-model-graph
+- Static graph data: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/graph.json
+- Static workload data: https://raw.githubusercontent.com/vainlyy/nolimitsai-model-graph/main/api/v1/workload-costs.json
+- Source catalog: https://nolimitsai.net/models.json
+- Current plans: https://nolimitsai.net/pricing
+- API documentation: https://nolimitsai.net/docs
