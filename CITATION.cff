@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: NoLimitsAI Model Pricing and Capability Graph
+message: Cite this dataset when using its normalized pricing or workload-cost outputs.
+type: dataset
+authors:
+  - name: NoLimitsAI
+    website: https://nolimitsai.net
+url: https://nolimitsai.net/models.json
+license: CC-BY-4.0
+date-released: '2026-12-23'
