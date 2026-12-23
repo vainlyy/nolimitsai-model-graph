@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI API Price Index — list prices for 49 models | NoLimitsAI</title>
+  <meta name="description" content="Searchable index of published list prices for 49 AI models in the NoLimitsAI catalog, with per-request cost estimates for six token scenarios. Illustrative estimates, not observed bills. Operated by NoLimitsAI.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <header class="site-header">
+    <p class="disclosure" role="note">Operated by NoLimitsAI; commercial interest; not independent endorsement.</p>
+    <h1>AI API Price Index</h1>
+    <p class="tagline">
+      Published list prices for 49 models in the public NoLimitsAI catalog, with arithmetic
+      cost estimates for six token scenarios. <strong>Illustrative estimates, not observed bills.</strong>
+    </p>
+    <p class="header-links">
+      <a href="https://nolimitsai.net/pricing">See current pricing on nolimitsai.net</a>
+      <span class="sep" aria-hidden="true">·</span>
+      Data snapshot: <time datetime="2026-12-23">2026-12-23</time>
+    </p>
+  </header>
+
+  <main id="main">
+    <noscript>
+      <p class="noscript-note">
+        This page uses a small amount of JavaScript for search, filtering and sorting.
+        The underlying data is embedded locally in <code>data.js</code>; no network requests are made.
+      </p>
+    </noscript>
+
+    <section class="controls" aria-label="Search, filter and scenario controls">
+      <div class="control">
+        <label for="search-input">Search models</label>
+        <input id="search-input" type="search" placeholder="Name, family or model ID"
+               autocomplete="off" spellcheck="false">
+      </div>
+      <div class="control">
+        <label for="family-select">Family</label>
+        <select id="family-select">
+          <option value="all">All families</option>
+        </select>
+      </div>
+      <div class="control">
+        <label for="scenario-select">Cost scenario</label>
+        <select id="scenario-select"></select>
+      </div>
+      <div class="control control-reset">
+        <button id="reset-button" type="button">Reset filters</button>
+      </div>
+    </section>
+
+    <section class="scenario-panel" id="scenario-panel" aria-live="polite" aria-label="Scenario token assumptions"></section>
+
+    <p class="tier-note" id="tier-note"></p>
+
+    <p class="result-count" id="result-count" role="status"></p>
+
+    <div class="table-wrap" tabindex="0" role="region" aria-labelledby="table-caption">
+      <table id="price-table">
+        <caption id="table-caption">
+          List prices per 1M tokens (USD) and cost estimates for the selected scenario.
+          Column headers marked as sortable can be activated with the keyboard.
+        </caption>
+        <thead>
+          <tr>
+            <th scope="col" id="th-name" aria-sort="ascending">
+              <button type="button" class="sort-button" data-sort-key="name"
+                      aria-label="Sort by model name">Model <span class="sort-arrow" aria-hidden="true"></span></button>
+            </th>
+            <th scope="col">Family</th>
+            <th scope="col">Context window</th>
+            <th scope="col" id="th-input" aria-sort="none">
+              <button type="button" class="sort-button" data-sort-key="input"
+                      aria-label="Sort by input price per 1M tokens">Input $/1M <span class="sort-arrow" aria-hidden="true"></span></button>
+            </th>
+            <th scope="col" id="th-output" aria-sort="none">
+              <button type="button" class="sort-button" data-sort-key="output"
+                      aria-label="Sort by output price per 1M tokens">Output $/1M <span class="sort-arrow" aria-hidden="true"></span></button>
+            </th>
+            <th scope="col" class="num">Cost per request<span class="th-sub" id="th-scenario-label"></span></th>
+            <th scope="col" class="num">Cost per 1,000 requests<span class="th-sub" id="th-scenario-label-2"></span></th>
+            <th scope="col">Notes</th>
+          </tr>
+        </thead>
+        <tbody id="table-body"></tbody>
+      </table>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <section aria-labelledby="footer-disclaimer">
+      <h2 id="footer-disclaimer">Disclaimer</h2>
+      <p id="footer-disclaimer-text"></p>
+    </section>
+    <section aria-labelledby="footer-method">
+      <h2 id="footer-method">Method</h2>
+      <p id="footer-method-text"></p>
+      <p>
+        Sorting by input or output price uses each model’s base tier (prompt size below any
+        long-context threshold). Cost estimates assume the token amounts shown for the selected
+        scenario and do not account for provider-side discounts, retries, or plan terms.
+      </p>
+    </section>
+    <section aria-labelledby="footer-provenance">
+      <h2 id="footer-provenance">Provenance</h2>
+      <ul id="provenance-list"></ul>
+    </section>
+    <section aria-labelledby="footer-disclosure">
+      <h2 id="footer-disclosure">Disclosure</h2>
+      <p id="footer-disclosure-text"></p>
+      <p>
+        <a href="https://nolimitsai.net/pricing">Current pricing and plan details</a> ·
+        <a href="https://nolimitsai.net/models.json">Raw catalog data (JSON)</a>
+      </p>
+    </section>
+    <p class="selfcheck" id="selfcheck" role="status"></p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
