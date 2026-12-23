@@ -1,0 +1,5638 @@
+{
+  "schema_version": "1.0.0",
+  "generated_at": "2026-12-23",
+  "source_graph_sha256": "914aee2b24593c01cca4bd71db1dff3f25d55184d1411709118ce6f33eb197e0",
+  "disclaimer": "Illustrative arithmetic estimates from public NoLimitsAI rates, not observed bills, quality comparisons, availability guarantees or independent endorsements. Actual usage and charges vary. Prompt tokens include fresh and cached input for tier selection.",
+  "scenarios": [
+    {
+      "id": "short_chat",
+      "name": "Short chat response",
+      "input_tokens": 700,
+      "cached_input_tokens": 0,
+      "output_tokens": 350
+    },
+    {
+      "id": "everyday_chat",
+      "name": "Everyday chat response",
+      "input_tokens": 4000,
+      "cached_input_tokens": 0,
+      "output_tokens": 1200
+    },
+    {
+      "id": "detailed_chat",
+      "name": "Detailed chat response",
+      "input_tokens": 16000,
+      "cached_input_tokens": 0,
+      "output_tokens": 4000
+    },
+    {
+      "id": "coding_agent_session",
+      "name": "Illustrative coding-agent request",
+      "input_tokens": 40000,
+      "cached_input_tokens": 0,
+      "output_tokens": 800
+    },
+    {
+      "id": "cache_heavy_agent_session",
+      "name": "Illustrative cache-heavy coding-agent request",
+      "input_tokens": 8000,
+      "cached_input_tokens": 32000,
+      "output_tokens": 800
+    },
+    {
+      "id": "long_context_review",
+      "name": "Illustrative long-context review",
+      "input_tokens": 300000,
+      "cached_input_tokens": 0,
+      "output_tokens": 6000
+    }
+  ],
+  "estimates": [
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006825,
+          "cached_input": 0.0,
+          "output": 0.00034125
+        },
+        "cost_per_request_usd": 0.00102375,
+        "cost_per_1000_requests_usd": 1.02375,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0001575,
+          "cached_input": 0.0,
+          "output": 7.875e-05
+        },
+        "cost_per_request_usd": 0.00023625000000000002,
+        "cost_per_1000_requests_usd": 0.23625000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0001575,
+          "cached_input": 0.0,
+          "output": 7.875e-05
+        },
+        "cost_per_request_usd": 0.00023625000000000002,
+        "cost_per_1000_requests_usd": 0.23625000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0001575,
+          "cached_input": 0.0,
+          "output": 7.875e-05
+        },
+        "cost_per_request_usd": 0.00023625000000000002,
+        "cost_per_1000_requests_usd": 0.23625000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 5.25e-05,
+          "cached_input": 0.0,
+          "output": 2.625e-05
+        },
+        "cost_per_request_usd": 7.875e-05,
+        "cost_per_1000_requests_usd": 0.07875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00047250000000000005,
+          "cached_input": 0.0,
+          "output": 0.00023625000000000002
+        },
+        "cost_per_request_usd": 0.0007087500000000001,
+        "cost_per_1000_requests_usd": 0.7087500000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00047250000000000005,
+          "cached_input": 0.0,
+          "output": 0.00023625000000000002
+        },
+        "cost_per_request_usd": 0.0007087500000000001,
+        "cost_per_1000_requests_usd": 0.7087500000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00047250000000000005,
+          "cached_input": 0.0,
+          "output": 0.00023625000000000002
+        },
+        "cost_per_request_usd": 0.0007087500000000001,
+        "cost_per_1000_requests_usd": 0.7087500000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00047250000000000005,
+          "cached_input": 0.0,
+          "output": 0.00023625000000000002
+        },
+        "cost_per_request_usd": 0.0007087500000000001,
+        "cost_per_1000_requests_usd": 0.7087500000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 3.15e-05,
+          "cached_input": 0.0,
+          "output": 1.575e-05
+        },
+        "cost_per_request_usd": 4.7249999999999997e-05,
+        "cost_per_1000_requests_usd": 0.04724999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0013125
+        },
+        "cost_per_request_usd": 0.0018375000000000002,
+        "cost_per_1000_requests_usd": 1.8375000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000735,
+          "cached_input": 0.0,
+          "output": 0.0003675
+        },
+        "cost_per_request_usd": 0.0011025,
+        "cost_per_1000_requests_usd": 1.1025,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00084,
+          "cached_input": 0.0,
+          "output": 0.00042
+        },
+        "cost_per_request_usd": 0.00126,
+        "cost_per_1000_requests_usd": 1.26,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00126,
+          "cached_input": 0.0,
+          "output": 0.00315
+        },
+        "cost_per_request_usd": 0.00441,
+        "cost_per_1000_requests_usd": 4.41,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00084,
+          "cached_input": 0.0,
+          "output": 0.00042
+        },
+        "cost_per_request_usd": 0.00126,
+        "cost_per_1000_requests_usd": 1.26,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 6.3e-05,
+          "cached_input": 0.0,
+          "output": 3.15e-05
+        },
+        "cost_per_request_usd": 9.449999999999999e-05,
+        "cost_per_1000_requests_usd": 0.09449999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 5.25e-05,
+          "cached_input": 0.0,
+          "output": 2.625e-05
+        },
+        "cost_per_request_usd": 7.875e-05,
+        "cost_per_1000_requests_usd": 0.07875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 5.25e-05,
+          "cached_input": 0.0,
+          "output": 2.625e-05
+        },
+        "cost_per_request_usd": 7.875e-05,
+        "cost_per_1000_requests_usd": 0.07875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 2.625e-05,
+          "cached_input": 0.0,
+          "output": 1.3125e-05
+        },
+        "cost_per_request_usd": 3.9375e-05,
+        "cost_per_1000_requests_usd": 0.039375,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 2.625e-05,
+          "cached_input": 0.0,
+          "output": 1.3125e-05
+        },
+        "cost_per_request_usd": 3.9375e-05,
+        "cost_per_1000_requests_usd": 0.039375,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00084,
+          "cached_input": 0.0,
+          "output": 0.00042
+        },
+        "cost_per_request_usd": 0.00126,
+        "cost_per_1000_requests_usd": 1.26,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 2.1e-05,
+          "cached_input": 0.0,
+          "output": 1.05e-05
+        },
+        "cost_per_request_usd": 3.15e-05,
+        "cost_per_1000_requests_usd": 0.0315,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 5.25e-05,
+          "cached_input": 0.0,
+          "output": 2.625e-05
+        },
+        "cost_per_request_usd": 7.875e-05,
+        "cost_per_1000_requests_usd": 0.07875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 2.1e-05,
+          "cached_input": 0.0,
+          "output": 1.05e-05
+        },
+        "cost_per_request_usd": 3.15e-05,
+        "cost_per_1000_requests_usd": 0.0315,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0001575,
+          "cached_input": 0.0,
+          "output": 7.875e-05
+        },
+        "cost_per_request_usd": 0.00023625000000000002,
+        "cost_per_1000_requests_usd": 0.23625000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000735,
+          "cached_input": 0.0,
+          "output": 0.0003675
+        },
+        "cost_per_request_usd": 0.0011025,
+        "cost_per_1000_requests_usd": 1.1025,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 3.15e-05,
+          "cached_input": 0.0,
+          "output": 1.575e-05
+        },
+        "cost_per_request_usd": 4.7249999999999997e-05,
+        "cost_per_1000_requests_usd": 0.04724999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0002625,
+          "cached_input": 0.0,
+          "output": 0.00013125
+        },
+        "cost_per_request_usd": 0.00039375,
+        "cost_per_1000_requests_usd": 0.39375,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0002625,
+          "cached_input": 0.0,
+          "output": 0.00013125
+        },
+        "cost_per_request_usd": 0.00039375,
+        "cost_per_1000_requests_usd": 0.39375,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000105,
+          "cached_input": 0.0,
+          "output": 5.25e-05
+        },
+        "cost_per_request_usd": 0.0001575,
+        "cost_per_1000_requests_usd": 0.1575,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000105,
+          "cached_input": 0.0,
+          "output": 5.25e-05
+        },
+        "cost_per_request_usd": 0.0001575,
+        "cost_per_1000_requests_usd": 0.1575,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000105,
+          "cached_input": 0.0,
+          "output": 5.25e-05
+        },
+        "cost_per_request_usd": 0.0001575,
+        "cost_per_1000_requests_usd": 0.1575,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000105,
+          "cached_input": 0.0,
+          "output": 5.25e-05
+        },
+        "cost_per_request_usd": 0.0001575,
+        "cost_per_1000_requests_usd": 0.1575,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 3.15e-05,
+          "cached_input": 0.0,
+          "output": 1.575e-05
+        },
+        "cost_per_request_usd": 4.7249999999999997e-05,
+        "cost_per_1000_requests_usd": 0.04724999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0001575,
+          "cached_input": 0.0,
+          "output": 7.875e-05
+        },
+        "cost_per_request_usd": 0.00023625000000000002,
+        "cost_per_1000_requests_usd": 0.23625000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000315,
+          "cached_input": 0.0,
+          "output": 0.0001575
+        },
+        "cost_per_request_usd": 0.00047250000000000005,
+        "cost_per_1000_requests_usd": 0.47250000000000003,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00147,
+          "cached_input": 0.0,
+          "output": 0.00147
+        },
+        "cost_per_request_usd": 0.00294,
+        "cost_per_1000_requests_usd": 2.94,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0002625,
+          "cached_input": 0.0,
+          "output": 0.0007875
+        },
+        "cost_per_request_usd": 0.00105,
+        "cost_per_1000_requests_usd": 1.05,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000525,
+          "cached_input": 0.0,
+          "output": 0.0002625
+        },
+        "cost_per_request_usd": 0.0007875,
+        "cost_per_1000_requests_usd": 0.7875,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "short_chat",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 700,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.000315,
+          "cached_input": 0.0,
+          "output": 0.0001575
+        },
+        "cost_per_request_usd": 0.00047250000000000005,
+        "cost_per_1000_requests_usd": 0.47250000000000003,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0039,
+          "cached_input": 0.0,
+          "output": 0.00117
+        },
+        "cost_per_request_usd": 0.00507,
+        "cost_per_1000_requests_usd": 5.07,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0009,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.00117,
+        "cost_per_1000_requests_usd": 1.17,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0009,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.00117,
+        "cost_per_1000_requests_usd": 1.17,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0009,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.00117,
+        "cost_per_1000_requests_usd": 1.17,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.0,
+          "output": 9e-05
+        },
+        "cost_per_request_usd": 0.00039,
+        "cost_per_1000_requests_usd": 0.39,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0027,
+          "cached_input": 0.0,
+          "output": 0.00081
+        },
+        "cost_per_request_usd": 0.00351,
+        "cost_per_1000_requests_usd": 3.5100000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0027,
+          "cached_input": 0.0,
+          "output": 0.00081
+        },
+        "cost_per_request_usd": 0.00351,
+        "cost_per_1000_requests_usd": 3.5100000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0027,
+          "cached_input": 0.0,
+          "output": 0.00081
+        },
+        "cost_per_request_usd": 0.00351,
+        "cost_per_1000_requests_usd": 3.5100000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0027,
+          "cached_input": 0.0,
+          "output": 0.00081
+        },
+        "cost_per_request_usd": 0.00351,
+        "cost_per_1000_requests_usd": 3.5100000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00018,
+          "cached_input": 0.0,
+          "output": 5.4e-05
+        },
+        "cost_per_request_usd": 0.000234,
+        "cost_per_1000_requests_usd": 0.23399999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.0075,
+        "cost_per_1000_requests_usd": 7.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0042,
+          "cached_input": 0.0,
+          "output": 0.00126
+        },
+        "cost_per_request_usd": 0.00546,
+        "cost_per_1000_requests_usd": 5.46,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0048,
+          "cached_input": 0.0,
+          "output": 0.00144
+        },
+        "cost_per_request_usd": 0.00624,
+        "cost_per_1000_requests_usd": 6.24,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0072,
+          "cached_input": 0.0,
+          "output": 0.0108
+        },
+        "cost_per_request_usd": 0.018000000000000002,
+        "cost_per_1000_requests_usd": 18.000000000000004,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0048,
+          "cached_input": 0.0,
+          "output": 0.00144
+        },
+        "cost_per_request_usd": 0.00624,
+        "cost_per_1000_requests_usd": 6.24,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00036,
+          "cached_input": 0.0,
+          "output": 0.000108
+        },
+        "cost_per_request_usd": 0.000468,
+        "cost_per_1000_requests_usd": 0.46799999999999997,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.0,
+          "output": 9e-05
+        },
+        "cost_per_request_usd": 0.00039,
+        "cost_per_1000_requests_usd": 0.39,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.0,
+          "output": 9e-05
+        },
+        "cost_per_request_usd": 0.00039,
+        "cost_per_1000_requests_usd": 0.39,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00015,
+          "cached_input": 0.0,
+          "output": 4.5e-05
+        },
+        "cost_per_request_usd": 0.000195,
+        "cost_per_1000_requests_usd": 0.195,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00015,
+          "cached_input": 0.0,
+          "output": 4.5e-05
+        },
+        "cost_per_request_usd": 0.000195,
+        "cost_per_1000_requests_usd": 0.195,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0048,
+          "cached_input": 0.0,
+          "output": 0.00144
+        },
+        "cost_per_request_usd": 0.00624,
+        "cost_per_1000_requests_usd": 6.24,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00012,
+          "cached_input": 0.0,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.000156,
+        "cost_per_1000_requests_usd": 0.156,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.0,
+          "output": 9e-05
+        },
+        "cost_per_request_usd": 0.00039,
+        "cost_per_1000_requests_usd": 0.39,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00012,
+          "cached_input": 0.0,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.000156,
+        "cost_per_1000_requests_usd": 0.156,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0009,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.00117,
+        "cost_per_1000_requests_usd": 1.17,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0042,
+          "cached_input": 0.0,
+          "output": 0.00126
+        },
+        "cost_per_request_usd": 0.00546,
+        "cost_per_1000_requests_usd": 5.46,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00018,
+          "cached_input": 0.0,
+          "output": 5.4e-05
+        },
+        "cost_per_request_usd": 0.000234,
+        "cost_per_1000_requests_usd": 0.23399999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0015,
+          "cached_input": 0.0,
+          "output": 0.00045
+        },
+        "cost_per_request_usd": 0.00195,
+        "cost_per_1000_requests_usd": 1.95,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0015,
+          "cached_input": 0.0,
+          "output": 0.00045
+        },
+        "cost_per_request_usd": 0.00195,
+        "cost_per_1000_requests_usd": 1.95,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.00078,
+        "cost_per_1000_requests_usd": 0.78,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.00078,
+        "cost_per_1000_requests_usd": 0.78,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.00078,
+        "cost_per_1000_requests_usd": 0.78,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.00078,
+        "cost_per_1000_requests_usd": 0.78,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00018,
+          "cached_input": 0.0,
+          "output": 5.4e-05
+        },
+        "cost_per_request_usd": 0.000234,
+        "cost_per_1000_requests_usd": 0.23399999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0009,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.00117,
+        "cost_per_1000_requests_usd": 1.17,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00234,
+        "cost_per_1000_requests_usd": 2.34,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0084,
+          "cached_input": 0.0,
+          "output": 0.00504
+        },
+        "cost_per_request_usd": 0.01344,
+        "cost_per_1000_requests_usd": 13.440000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0015,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.004200000000000001,
+        "cost_per_1000_requests_usd": 4.2,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0039,
+        "cost_per_1000_requests_usd": 3.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "everyday_chat",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 4000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00234,
+        "cost_per_1000_requests_usd": 2.34,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0156,
+          "cached_input": 0.0,
+          "output": 0.0039
+        },
+        "cost_per_request_usd": 0.0195,
+        "cost_per_1000_requests_usd": 19.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0045,
+        "cost_per_1000_requests_usd": 4.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0045,
+        "cost_per_1000_requests_usd": 4.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0045,
+        "cost_per_1000_requests_usd": 4.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0014999999999999998,
+        "cost_per_1000_requests_usd": 1.4999999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0108,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.013500000000000002,
+        "cost_per_1000_requests_usd": 13.500000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0108,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.013500000000000002,
+        "cost_per_1000_requests_usd": 13.500000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0108,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.013500000000000002,
+        "cost_per_1000_requests_usd": 13.500000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0108,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.013500000000000002,
+        "cost_per_1000_requests_usd": 13.500000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00072,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0009000000000000001,
+        "cost_per_1000_requests_usd": 0.9000000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.015
+        },
+        "cost_per_request_usd": 0.027,
+        "cost_per_1000_requests_usd": 27.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0168,
+          "cached_input": 0.0,
+          "output": 0.0042
+        },
+        "cost_per_request_usd": 0.020999999999999998,
+        "cost_per_1000_requests_usd": 20.999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0192,
+          "cached_input": 0.0,
+          "output": 0.0048
+        },
+        "cost_per_request_usd": 0.023999999999999997,
+        "cost_per_1000_requests_usd": 23.999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0288,
+          "cached_input": 0.0,
+          "output": 0.036
+        },
+        "cost_per_request_usd": 0.0648,
+        "cost_per_1000_requests_usd": 64.8,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0192,
+          "cached_input": 0.0,
+          "output": 0.0048
+        },
+        "cost_per_request_usd": 0.023999999999999997,
+        "cost_per_1000_requests_usd": 23.999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00144,
+          "cached_input": 0.0,
+          "output": 0.00036
+        },
+        "cost_per_request_usd": 0.0018000000000000002,
+        "cost_per_1000_requests_usd": 1.8000000000000003,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0014999999999999998,
+        "cost_per_1000_requests_usd": 1.4999999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0014999999999999998,
+        "cost_per_1000_requests_usd": 1.4999999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00015
+        },
+        "cost_per_request_usd": 0.0007499999999999999,
+        "cost_per_1000_requests_usd": 0.7499999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.0,
+          "output": 0.00015
+        },
+        "cost_per_request_usd": 0.0007499999999999999,
+        "cost_per_1000_requests_usd": 0.7499999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0192,
+          "cached_input": 0.0,
+          "output": 0.0048
+        },
+        "cost_per_request_usd": 0.023999999999999997,
+        "cost_per_1000_requests_usd": 23.999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00048,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0006000000000000001,
+        "cost_per_1000_requests_usd": 0.6000000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0014999999999999998,
+        "cost_per_1000_requests_usd": 1.4999999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00048,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0006000000000000001,
+        "cost_per_1000_requests_usd": 0.6000000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0045,
+        "cost_per_1000_requests_usd": 4.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0168,
+          "cached_input": 0.0,
+          "output": 0.0042
+        },
+        "cost_per_request_usd": 0.020999999999999998,
+        "cost_per_1000_requests_usd": 20.999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00072,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0009000000000000001,
+        "cost_per_1000_requests_usd": 0.9000000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.0015
+        },
+        "cost_per_request_usd": 0.0075,
+        "cost_per_1000_requests_usd": 7.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.0015
+        },
+        "cost_per_request_usd": 0.0075,
+        "cost_per_1000_requests_usd": 7.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0024,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0029999999999999996,
+        "cost_per_1000_requests_usd": 2.9999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0024,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0029999999999999996,
+        "cost_per_1000_requests_usd": 2.9999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0024,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0029999999999999996,
+        "cost_per_1000_requests_usd": 2.9999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0024,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0029999999999999996,
+        "cost_per_1000_requests_usd": 2.9999999999999996,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00072,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0009000000000000001,
+        "cost_per_1000_requests_usd": 0.9000000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.0045,
+        "cost_per_1000_requests_usd": 4.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0072,
+          "cached_input": 0.0,
+          "output": 0.0018
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0336,
+          "cached_input": 0.0,
+          "output": 0.0168
+        },
+        "cost_per_request_usd": 0.0504,
+        "cost_per_1000_requests_usd": 50.4,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.009
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.012,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.015,
+        "cost_per_1000_requests_usd": 15.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "detailed_chat",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 16000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0072,
+          "cached_input": 0.0,
+          "output": 0.0018
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.039,
+          "cached_input": 0.0,
+          "output": 0.00078
+        },
+        "cost_per_request_usd": 0.03978,
+        "cost_per_1000_requests_usd": 39.78,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.0030600000000000002,
+        "cost_per_1000_requests_usd": 3.06,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.027,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.02754,
+        "cost_per_1000_requests_usd": 27.54,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.027,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.02754,
+        "cost_per_1000_requests_usd": 27.54,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.027,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.02754,
+        "cost_per_1000_requests_usd": 27.54,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.027,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.02754,
+        "cost_per_1000_requests_usd": 27.54,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.001836,
+        "cost_per_1000_requests_usd": 1.8359999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.033,
+        "cost_per_1000_requests_usd": 33.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.042,
+          "cached_input": 0.0,
+          "output": 0.00084
+        },
+        "cost_per_request_usd": 0.04284,
+        "cost_per_1000_requests_usd": 42.84,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.048,
+          "cached_input": 0.0,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.048960000000000004,
+        "cost_per_1000_requests_usd": 48.96,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.072,
+          "cached_input": 0.0,
+          "output": 0.0072
+        },
+        "cost_per_request_usd": 0.07919999999999999,
+        "cost_per_1000_requests_usd": 79.19999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.048,
+          "cached_input": 0.0,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.048960000000000004,
+        "cost_per_1000_requests_usd": 48.96,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0,
+          "output": 7.2e-05
+        },
+        "cost_per_request_usd": 0.003672,
+        "cost_per_1000_requests_usd": 3.6719999999999997,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.0030600000000000002,
+        "cost_per_1000_requests_usd": 3.06,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.0030600000000000002,
+        "cost_per_1000_requests_usd": 3.06,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0015,
+          "cached_input": 0.0,
+          "output": 3e-05
+        },
+        "cost_per_request_usd": 0.0015300000000000001,
+        "cost_per_1000_requests_usd": 1.53,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0015,
+          "cached_input": 0.0,
+          "output": 3e-05
+        },
+        "cost_per_request_usd": 0.0015300000000000001,
+        "cost_per_1000_requests_usd": 1.53,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.048,
+          "cached_input": 0.0,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.048960000000000004,
+        "cost_per_1000_requests_usd": 48.96,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 2.4e-05
+        },
+        "cost_per_request_usd": 0.0012239999999999998,
+        "cost_per_1000_requests_usd": 1.2239999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.0030600000000000002,
+        "cost_per_1000_requests_usd": 3.06,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.0,
+          "output": 2.4e-05
+        },
+        "cost_per_request_usd": 0.0012239999999999998,
+        "cost_per_1000_requests_usd": 1.2239999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.042,
+          "cached_input": 0.0,
+          "output": 0.00084
+        },
+        "cost_per_request_usd": 0.04284,
+        "cost_per_1000_requests_usd": 42.84,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.001836,
+        "cost_per_1000_requests_usd": 1.8359999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.015,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0153,
+        "cost_per_1000_requests_usd": 15.299999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.015,
+          "cached_input": 0.0,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0153,
+        "cost_per_1000_requests_usd": 15.299999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0061200000000000004,
+        "cost_per_1000_requests_usd": 6.12,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0061200000000000004,
+        "cost_per_1000_requests_usd": 6.12,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0061200000000000004,
+        "cost_per_1000_requests_usd": 6.12,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.0061200000000000004,
+        "cost_per_1000_requests_usd": 6.12,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.001836,
+        "cost_per_1000_requests_usd": 1.8359999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.018,
+          "cached_input": 0.0,
+          "output": 0.00036
+        },
+        "cost_per_request_usd": 0.018359999999999998,
+        "cost_per_1000_requests_usd": 18.36,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.084,
+          "cached_input": 0.0,
+          "output": 0.00336
+        },
+        "cost_per_request_usd": 0.08736000000000001,
+        "cost_per_1000_requests_usd": 87.36000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.015,
+          "cached_input": 0.0,
+          "output": 0.0018
+        },
+        "cost_per_request_usd": 0.0168,
+        "cost_per_1000_requests_usd": 16.8,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.03,
+          "cached_input": 0.0,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.0306,
+        "cost_per_1000_requests_usd": 30.599999999999998,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "coding_agent_session",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.018,
+          "cached_input": 0.0,
+          "output": 0.00036
+        },
+        "cost_per_request_usd": 0.018359999999999998,
+        "cost_per_1000_requests_usd": 18.36,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0078,
+          "cached_input": 0.00288,
+          "output": 0.00078
+        },
+        "cost_per_request_usd": 0.01146,
+        "cost_per_1000_requests_usd": 11.459999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.00192,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0039000000000000003,
+        "cost_per_1000_requests_usd": 3.9000000000000004,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.00192,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0039000000000000003,
+        "cost_per_1000_requests_usd": 3.9000000000000004,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.00192,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.0039000000000000003,
+        "cost_per_1000_requests_usd": 3.9000000000000004,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.00048,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.00114,
+        "cost_per_1000_requests_usd": 1.14,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0054,
+          "cached_input": 0.00192,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00786,
+        "cost_per_1000_requests_usd": 7.86,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0054,
+          "cached_input": 0.00192,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00786,
+        "cost_per_1000_requests_usd": 7.86,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0054,
+          "cached_input": 0.00192,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00786,
+        "cost_per_1000_requests_usd": 7.86,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0054,
+          "cached_input": 0.00192,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.00786,
+        "cost_per_1000_requests_usd": 7.86,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00036,
+          "cached_input": 0.00048,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.000876,
+        "cost_per_1000_requests_usd": 0.876,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.00288,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.00948,
+        "cost_per_1000_requests_usd": 9.48,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0012,
+          "output": 0.003
+        },
+        "cost_per_request_usd": 0.0102,
+        "cost_per_1000_requests_usd": 10.200000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0084,
+          "cached_input": 0.00336,
+          "output": 0.00084
+        },
+        "cost_per_request_usd": 0.0126,
+        "cost_per_1000_requests_usd": 12.6,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0096,
+          "cached_input": 0.00336,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.01392,
+        "cost_per_1000_requests_usd": 13.92,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0144,
+          "cached_input": 0.00288,
+          "output": 0.0072
+        },
+        "cost_per_request_usd": 0.024480000000000002,
+        "cost_per_1000_requests_usd": 24.48,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0096,
+          "cached_input": 0.0024,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.01296,
+        "cost_per_1000_requests_usd": 12.959999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00072,
+          "cached_input": 0.000816,
+          "output": 7.2e-05
+        },
+        "cost_per_request_usd": 0.001608,
+        "cost_per_1000_requests_usd": 1.608,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.00048,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.00114,
+        "cost_per_1000_requests_usd": 1.14,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.00048,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.00114,
+        "cost_per_1000_requests_usd": 1.14,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.00012,
+          "output": 3e-05
+        },
+        "cost_per_request_usd": 0.00045,
+        "cost_per_1000_requests_usd": 0.45,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0003,
+          "cached_input": 0.00012,
+          "output": 3e-05
+        },
+        "cost_per_request_usd": 0.00045,
+        "cost_per_1000_requests_usd": 0.45,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0096,
+          "cached_input": 0.012,
+          "output": 0.00096
+        },
+        "cost_per_request_usd": 0.02256,
+        "cost_per_1000_requests_usd": 22.56,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00024,
+          "cached_input": 0.00024,
+          "output": 2.4e-05
+        },
+        "cost_per_request_usd": 0.000504,
+        "cost_per_1000_requests_usd": 0.504,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0006,
+          "cached_input": 0.00048,
+          "output": 6e-05
+        },
+        "cost_per_request_usd": 0.00114,
+        "cost_per_1000_requests_usd": 1.14,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00024,
+          "cached_input": 0.00024,
+          "output": 2.4e-05
+        },
+        "cost_per_request_usd": 0.000504,
+        "cost_per_1000_requests_usd": 0.504,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.0024,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.004379999999999999,
+        "cost_per_1000_requests_usd": 4.379999999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0084,
+          "cached_input": 0.00768,
+          "output": 0.00084
+        },
+        "cost_per_request_usd": 0.01692,
+        "cost_per_1000_requests_usd": 16.92,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00036,
+          "cached_input": 0.000128016,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.000524016,
+        "cost_per_1000_requests_usd": 0.5240159999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0024,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0057,
+        "cost_per_1000_requests_usd": 5.7,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0024,
+          "output": 0.0003
+        },
+        "cost_per_request_usd": 0.0057,
+        "cost_per_1000_requests_usd": 5.7,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.00096,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.00228,
+        "cost_per_1000_requests_usd": 2.28,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.00096,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.00228,
+        "cost_per_1000_requests_usd": 2.28,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.00096,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.00228,
+        "cost_per_1000_requests_usd": 2.28,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0012,
+          "cached_input": 0.000144,
+          "output": 0.00012
+        },
+        "cost_per_request_usd": 0.001464,
+        "cost_per_1000_requests_usd": 1.464,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.00036,
+          "cached_input": 9.6e-05,
+          "output": 3.6e-05
+        },
+        "cost_per_request_usd": 0.000492,
+        "cost_per_1000_requests_usd": 0.49200000000000005,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0018,
+          "cached_input": 0.00144,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.00342,
+        "cost_per_1000_requests_usd": 3.42,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0024,
+          "output": 0.00036
+        },
+        "cost_per_request_usd": 0.00636,
+        "cost_per_1000_requests_usd": 6.36,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0168,
+          "cached_input": 0.00672,
+          "output": 0.00336
+        },
+        "cost_per_request_usd": 0.02688,
+        "cost_per_1000_requests_usd": 26.880000000000003,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.003,
+          "cached_input": 0.0012,
+          "output": 0.0018
+        },
+        "cost_per_request_usd": 0.006,
+        "cost_per_1000_requests_usd": 6.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.006,
+          "cached_input": 0.0024,
+          "output": 0.0006
+        },
+        "cost_per_request_usd": 0.009,
+        "cost_per_1000_requests_usd": 9.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "cache_heavy_agent_session",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 40000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0036,
+          "cached_input": 0.0024,
+          "output": 0.00036
+        },
+        "cost_per_request_usd": 0.00636,
+        "cost_per_1000_requests_usd": 6.36,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6-astra",
+      "model_name": "GPT-6 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.585,
+          "cached_input": 0.0,
+          "output": 0.008775
+        },
+        "cost_per_request_usd": 0.5937749999999999,
+        "cost_per_1000_requests_usd": 593.775,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-astra"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6.2-astra",
+      "model_name": "GPT-6.2 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-astra"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6.3-astra",
+      "model_name": "GPT-6.3 Astra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.2925,
+          "cached_input": 0.0,
+          "output": 0.00585
+        },
+        "cost_per_request_usd": 0.29835,
+        "cost_per_1000_requests_usd": 298.35,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.3-astra"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6.2-sol",
+      "model_name": "GPT-6.2 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0675,
+          "cached_input": 0.0,
+          "output": 0.00135
+        },
+        "cost_per_request_usd": 0.06885000000000001,
+        "cost_per_1000_requests_usd": 68.85000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.2-sol"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6.1-sol",
+      "model_name": "GPT-6.1 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.1755,
+          "cached_input": 0.0,
+          "output": 0.0026325
+        },
+        "cost_per_request_usd": 0.1781325,
+        "cost_per_1000_requests_usd": 178.1325,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6.1-sol"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6-sol",
+      "model_name": "GPT-6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.1755,
+          "cached_input": 0.0,
+          "output": 0.0026325
+        },
+        "cost_per_request_usd": 0.1781325,
+        "cost_per_1000_requests_usd": 178.1325,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-sol"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-6-luna",
+      "model_name": "GPT-6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.0585,
+          "cached_input": 0.0,
+          "output": 0.0008775
+        },
+        "cost_per_request_usd": 0.05937750000000001,
+        "cost_per_1000_requests_usd": 59.377500000000005,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-6-luna"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-5.6-sol",
+      "model_name": "GPT-5.6 Sol",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.5265,
+          "cached_input": 0.0,
+          "output": 0.007897499999999998
+        },
+        "cost_per_request_usd": 0.5343975,
+        "cost_per_1000_requests_usd": 534.3974999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-sol"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-5.6-terra",
+      "model_name": "GPT-5.6 Terra",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.5265,
+          "cached_input": 0.0,
+          "output": 0.007897499999999998
+        },
+        "cost_per_request_usd": 0.5343975,
+        "cost_per_1000_requests_usd": 534.3974999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-terra"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-5.6-luna",
+      "model_name": "GPT-5.6 Luna",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 272001,
+        "components_usd": {
+          "input": 0.5265,
+          "cached_input": 0.0,
+          "output": 0.007897499999999998
+        },
+        "cost_per_request_usd": 0.5343975,
+        "cost_per_1000_requests_usd": 534.3974999999999,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.6-luna"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gpt-5.5",
+      "model_name": "GPT-5.5",
+      "family": "gpt",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.2025,
+          "cached_input": 0.0,
+          "output": 0.004050000000000001
+        },
+        "cost_per_request_usd": 0.20655,
+        "cost_per_1000_requests_usd": 206.55,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gpt-5.5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-haiku-5-5",
+      "model_name": "Claude Haiku 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 100001,
+        "components_usd": {
+          "input": 0.08775,
+          "cached_input": 0.0,
+          "output": 0.001755
+        },
+        "cost_per_request_usd": 0.089505,
+        "cost_per_1000_requests_usd": 89.505,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-haiku-5-5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-sonnet-5",
+      "model_name": "Claude Sonnet 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-sonnet-5-5",
+      "model_name": "Claude Sonnet 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-sonnet-5-6",
+      "model_name": "Claude Sonnet 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0225
+        },
+        "cost_per_request_usd": 0.2475,
+        "cost_per_1000_requests_usd": 247.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-sonnet-5-6"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-4-6",
+      "model_name": "Claude Opus 4.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-6"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-4-7",
+      "model_name": "Claude Opus 4.7",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-7"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-4-8",
+      "model_name": "Claude Opus 4.8",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-4-8"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-5",
+      "model_name": "Claude Opus 5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-5-5",
+      "model_name": "Claude Opus 5.5",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.315,
+          "cached_input": 0.0,
+          "output": 0.0063
+        },
+        "cost_per_request_usd": 0.32130000000000003,
+        "cost_per_1000_requests_usd": 321.3,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-5-5-max",
+      "model_name": "Claude Opus 5.5 Max",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.36,
+          "cached_input": 0.0,
+          "output": 0.0072
+        },
+        "cost_per_request_usd": 0.36719999999999997,
+        "cost_per_1000_requests_usd": 367.2,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-5-max"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-opus-5-6",
+      "model_name": "Claude Opus 5.6",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.54,
+          "cached_input": 0.0,
+          "output": 0.054
+        },
+        "cost_per_request_usd": 0.5940000000000001,
+        "cost_per_1000_requests_usd": 594.0000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-opus-5-6"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "claude-fable-5-2",
+      "model_name": "Claude Fable 5.2",
+      "family": "claude",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.36,
+          "cached_input": 0.0,
+          "output": 0.0072
+        },
+        "cost_per_request_usd": 0.36719999999999997,
+        "cost_per_1000_requests_usd": 367.2,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/claude-fable-5-2"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.2",
+      "model_name": "GLM-5.2",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.027,
+          "cached_input": 0.0,
+          "output": 0.00054
+        },
+        "cost_per_request_usd": 0.02754,
+        "cost_per_1000_requests_usd": 27.54,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.2"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.3",
+      "model_name": "GLM-5.3",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0225,
+          "cached_input": 0.0,
+          "output": 0.00045
+        },
+        "cost_per_request_usd": 0.022949999999999998,
+        "cost_per_1000_requests_usd": 22.95,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.3-uncensored",
+      "model_name": "GLM-5.3 Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0225,
+          "cached_input": 0.0,
+          "output": 0.00045
+        },
+        "cost_per_request_usd": 0.022949999999999998,
+        "cost_per_1000_requests_usd": 22.95,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-uncensored"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.3-flash",
+      "model_name": "GLM-5.3 Flash",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.01125,
+          "cached_input": 0.0,
+          "output": 0.000225
+        },
+        "cost_per_request_usd": 0.011474999999999999,
+        "cost_per_1000_requests_usd": 11.475,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.3-flash-uncensored",
+      "model_name": "GLM-5.3 Flash Uncensored",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.01125,
+          "cached_input": 0.0,
+          "output": 0.000225
+        },
+        "cost_per_request_usd": 0.011474999999999999,
+        "cost_per_1000_requests_usd": 11.475,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-flash-uncensored"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "glm-5.3-abliterated",
+      "model_name": "GLM-5.3 Abliterated",
+      "family": "glm",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.36,
+          "cached_input": 0.0,
+          "output": 0.0072
+        },
+        "cost_per_request_usd": 0.36719999999999997,
+        "cost_per_1000_requests_usd": 367.2,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/glm-5.3-abliterated"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4.1-flash",
+      "model_name": "DeepSeek V4.1 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4.1-flash-1214-hq",
+      "model_name": "DeepSeek V4.1 Flash 1214 HQ",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0225,
+          "cached_input": 0.0,
+          "output": 0.00045
+        },
+        "cost_per_request_usd": 0.022949999999999998,
+        "cost_per_1000_requests_usd": 22.95,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-hq"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4.1-flash-1214",
+      "model_name": "DeepSeek V4.1 Flash 1214",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.009,
+          "cached_input": 0.0,
+          "output": 0.00018
+        },
+        "cost_per_request_usd": 0.009179999999999999,
+        "cost_per_1000_requests_usd": 9.18,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0675,
+          "cached_input": 0.0,
+          "output": 0.00135
+        },
+        "cost_per_request_usd": 0.06885000000000001,
+        "cost_per_1000_requests_usd": 68.85000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4.1-flash-1214-abliterated-fast",
+      "model_name": "DeepSeek V4.1 Flash 1214 Abliterated Fast",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.315,
+          "cached_input": 0.0,
+          "output": 0.0063
+        },
+        "cost_per_request_usd": 0.32130000000000003,
+        "cost_per_1000_requests_usd": 321.3,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4.1-flash-1214-abliterated-fast"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4-flash-0731",
+      "model_name": "DeepSeek V4 Flash",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0135,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.01377,
+        "cost_per_1000_requests_usd": 13.77,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-flash-0731"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4-pro-0813",
+      "model_name": "DeepSeek V4 Pro",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.1125,
+          "cached_input": 0.0,
+          "output": 0.00225
+        },
+        "cost_per_request_usd": 0.11475,
+        "cost_per_1000_requests_usd": 114.75,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-0813"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "deepseek-v4-pro-uncensored",
+      "model_name": "DeepSeek V4 Pro Uncensored",
+      "family": "deepseek",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.1125,
+          "cached_input": 0.0,
+          "output": 0.00225
+        },
+        "cost_per_request_usd": 0.11475,
+        "cost_per_1000_requests_usd": 114.75,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/deepseek-v4-pro-uncensored"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "grok-4.7",
+      "model_name": "Grok 4.7",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 200000,
+        "components_usd": {
+          "input": 0.117,
+          "cached_input": 0.0,
+          "output": 0.00234
+        },
+        "cost_per_request_usd": 0.11934,
+        "cost_per_1000_requests_usd": 119.34,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.7"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "grok-4.6",
+      "model_name": "Grok 4.6",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 200000,
+        "components_usd": {
+          "input": 0.117,
+          "cached_input": 0.0,
+          "output": 0.00234
+        },
+        "cost_per_request_usd": 0.11934,
+        "cost_per_1000_requests_usd": 119.34,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.6"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "grok-4.5",
+      "model_name": "Grok 4.5",
+      "family": "grok",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 200000,
+        "components_usd": {
+          "input": 0.117,
+          "cached_input": 0.0,
+          "output": 0.00234
+        },
+        "cost_per_request_usd": 0.11934,
+        "cost_per_1000_requests_usd": 119.34,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/grok-4.5"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "mimo-v2.6-pro",
+      "model_name": "MiMo V2.6 Pro",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.045,
+          "cached_input": 0.0,
+          "output": 0.0009
+        },
+        "cost_per_request_usd": 0.045899999999999996,
+        "cost_per_1000_requests_usd": 45.9,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-pro"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "mimo-v2.6-flash",
+      "model_name": "MiMo V2.6 Flash",
+      "family": "xiaomi",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0135,
+          "cached_input": 0.0,
+          "output": 0.00027
+        },
+        "cost_per_request_usd": 0.01377,
+        "cost_per_1000_requests_usd": 13.77,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/mimo-v2.6-flash"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "kimi-k3",
+      "model_name": "Kimi K3",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.0675,
+          "cached_input": 0.0,
+          "output": 0.00135
+        },
+        "cost_per_request_usd": 0.06885000000000001,
+        "cost_per_1000_requests_usd": 68.85000000000001,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "kimi-k3.1-pro",
+      "model_name": "Kimi K3.1 Pro",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.135,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.13770000000000002,
+        "cost_per_1000_requests_usd": 137.70000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "kimi-k3.1-pro-abliterated",
+      "model_name": "Kimi K3.1 Pro Abliterated",
+      "family": "kimi",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.63,
+          "cached_input": 0.0,
+          "output": 0.0252
+        },
+        "cost_per_request_usd": 0.6552,
+        "cost_per_1000_requests_usd": 655.2,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/kimi-k3.1-pro-abliterated"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "qwen4-abliterated",
+      "model_name": "Qwen4 Abliterated",
+      "family": "qwen",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.1125,
+          "cached_input": 0.0,
+          "output": 0.0135
+        },
+        "cost_per_request_usd": 0.126,
+        "cost_per_1000_requests_usd": 126.0,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/qwen4-abliterated"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gemini-4-carbon",
+      "model_name": "Gemini 4 Carbon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-carbon"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gemini-4-neon",
+      "model_name": "Gemini 4 Neon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.225,
+          "cached_input": 0.0,
+          "output": 0.0045
+        },
+        "cost_per_request_usd": 0.2295,
+        "cost_per_1000_requests_usd": 229.5,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-neon"
+    },
+    {
+      "scenario_id": "long_context_review",
+      "model_id": "gemini-4-argon",
+      "model_name": "Gemini 4 Argon",
+      "family": "google",
+      "estimate": {
+        "total_prompt_tokens": 300000,
+        "selected_minimum_prompt_tier": 0,
+        "components_usd": {
+          "input": 0.135,
+          "cached_input": 0.0,
+          "output": 0.0027
+        },
+        "cost_per_request_usd": 0.13770000000000002,
+        "cost_per_1000_requests_usd": 137.70000000000002,
+        "currency": "USD"
+      },
+      "model_url": "https://nolimitsai.net/models/gemini-4-argon"
+    }
+  ]
+}
