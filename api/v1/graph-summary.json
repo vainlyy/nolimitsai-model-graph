@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-23",
+  "source_sha256": "ce7e7c24e98435c81dc1893b51f333f695b14adb3b6b95f84e24fada59df6944",
+  "model_count": 49,
+  "pricing_tier_count": 60,
+  "families": {
+    "claude": 12,
+    "deepseek": 8,
+    "glm": 6,
+    "google": 3,
+    "gpt": 11,
+    "grok": 3,
+    "kimi": 3,
+    "qwen": 1,
+    "xiaomi": 2
+  },
+  "uncensored_model_count": 8,
+  "zdr_model_count": 1,
+  "tool_status": {
+    "supported": 2,
+    "unverified": 47
+  },
+  "missing_pricing_check_count": 0
+}

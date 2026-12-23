@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "captured_at": "2026-12-23",
+  "usage": "Read-only public source captures for the separated SEO distribution build. Hashes detect drift; they do not assert that every public claim is independently verified.",
+  "sources": [
+    {
+      "name": "models",
+      "url": "https://nolimitsai.net/models.json",
+      "path": "data/sources/models.json",
+      "media_type": "application/json",
+      "bytes": 31415,
+      "sha256": "ce7e7c24e98435c81dc1893b51f333f695b14adb3b6b95f84e24fada59df6944"
+    },
+    {
+      "name": "openapi",
+      "url": "https://nolimitsai.net/openapi.json",
+      "path": "data/sources/openapi.json",
+      "media_type": "application/json",
+      "bytes": 13190,
+      "sha256": "8e821eb523b910078f9f1375abf0aef5fe2331ce5c7be3365f5a9b1b2e17c9ad"
+    },
+    {
+      "name": "agent_summary",
+      "url": "https://nolimitsai.net/llms.txt",
+      "path": "data/sources/llms.txt",
+      "media_type": "text/plain",
+      "bytes": 2146,
+      "sha256": "46b71acf617eb322d256b9c4a6dfdbe5d654ebdc8ce244c25ce1433c8a31ceb3"
+    },
+    {
+      "name": "agent_full",
+      "url": "https://nolimitsai.net/llms-full.txt",
+      "path": "data/sources/llms-full.txt",
+      "media_type": "text/plain",
+      "bytes": 18994,
+      "sha256": "a1707411f3e5d1bf6b50103473f82f426cd9e4ecc192a3b1277acc20b95cca7d"
+    },
+    {
+      "name": "status",
+      "url": "https://nolimitsai.net/status",
+      "path": "data/sources/status.html",
+      "media_type": "text/html",
+      "bytes": 45781,
+      "sha256": "a107928f7f6ff46abd4bd51548219974648246a86d0067af38931fe75c3a4daf"
+    }
+  ]
+}
