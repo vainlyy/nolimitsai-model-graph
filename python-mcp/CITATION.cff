@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: "If you use this catalog data, please cite it as below."
+title: "nolimitsai-mcp: NoLimitsAI public model catalog and scenario cost estimates"
+type: software
+version: 0.1.0
+date-released: 2026-12-23
+license: MIT
+repository-code: >-
+  https://nolimitsai.net (data source); package maintained locally and
+  intentionally unpublished as of release date
+url: "https://nolimitsai.net"
+authors:
+  - name: NoLimitsAI
+    affiliation: NoLimitsAI
+summary: >-
+  Stdlib-only read-only query CLI and minimal stdio JSON-RPC server over the
+  NoLimitsAI public model catalog and precomputed scenario cost estimates.
+  Data snapshots are licensed CC-BY-4.0; code is MIT.
+keywords:
+  - llm-pricing
+  - model-catalog
+  - mcp
+  - json-rpc
+  - read-only
+preferred-citation:
+  type: dataset
+  title: "NoLimitsAI public model catalog (normalized graph snapshot, 2026-12-23)"
+  creators:
+    - name: NoLimitsAI
+      affiliation: NoLimitsAI
+  date-released: 2026-12-23
+  license: CC-BY-4.0
+  publisher: NoLimitsAI
+  notes: >-
+   Commercial-interest disclosure: maintained by NoLimitsAI, a commercial
+   provider included in its own data. Inclusion is not independent
+   endorsement. Estimates are illustrative arithmetic from public rates.

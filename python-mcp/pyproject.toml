@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nolimitsai-mcp"
+version = "0.1.0"
+description = "Stdlib-only read-only query CLI and minimal stdio JSON-RPC server for the NoLimitsAI public model catalog and precomputed scenario cost estimates."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "NoLimitsAI" }]
+keywords = ["mcp", "json-rpc", "llm-pricing", "catalog", "read-only"]
+dependencies = []
+
+[project.scripts]
+nolimitsai-mcp = "nolimitsai_mcp.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+nolimitsai_mcp = ["data/*.json"]
