@@ -1,0 +1,36 @@
+Data license notice
+Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+The data files bundled with this package — data/graph.json,
+data/workload-costs.json, and data/PROVENANCE.json — are licensed under the
+Creative Commons Attribution 4.0 International license (CC BY 4.0):
+
+    https://creativecommons.org/licenses/by/4.0/
+    Legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+
+Summary of what CC BY 4.0 requires
+----------------------------------
+You may share and adapt the data for any purpose, even commercially, provided
+that you:
+
+1. Give appropriate credit: attribute the data as "NoLimitsAI public model
+   catalog data (https://nolimitsai.net/models.json), normalized by
+   NoLimitsAI, generated 2026-12-23."
+2. Indicate if you made changes (for example: "hashes re-recorded on refresh"
+   or any normalization edits you applied).
+3. Do not suggest that NoLimitsAI endorses your use or derivative work.
+4. Include or link to this license notice and the license text above.
+
+Important context and limits
+----------------------------
+- The underlying facts come from NoLimitsAI's first-party public catalog.
+  NoLimitsAI is a commercial provider included in the data; provision of the
+  data is not an independent endorsement, and no independent verification of
+  model identity, quality, uptime, or prices is claimed.
+- Workload-cost figures are illustrative arithmetic estimates from public
+  rates, not observed bills. Actual usage and charges vary.
+- The data is provided "as is", without warranties of any kind. See
+  METHODOLOGY.md for generation details and the full disclaimer carried in
+  the data itself.
+- This notice summarizes obligations for convenience; the CC BY 4.0 legal
+  code governs in case of any discrepancy.

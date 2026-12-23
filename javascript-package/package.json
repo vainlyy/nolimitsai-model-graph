@@ -1,0 +1,48 @@
+{
+  "name": "nolimitsai-model-catalog",
+  "version": "1.0.0",
+  "description": "Read-only, zero-dependency ESM access to the NoLimitsAI public model catalog (49 models) and illustrative workload-cost arithmetic. Data is bundled at build time; nothing is fetched at runtime. Maintained by NoLimitsAI, a commercial provider included in the data; inclusion is not independent endorsement.",
+  "type": "module",
+  "private": true,
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "README.md",
+    "LICENSE-CODE",
+    "LICENSE-DATA",
+    "CITATION.cff",
+    "METHODOLOGY.md",
+    "data/graph.json",
+    "data/workload-costs.json",
+    "data/PROVENANCE.json"
+  ],
+  "scripts": {
+    "test": "node --test test.js"
+  },
+  "keywords": [
+    "nolimitsai",
+    "model-catalog",
+    "llm-pricing",
+    "workload-costs",
+    "readonly",
+    "zero-dependencies"
+  ],
+  "license": "MIT (code) / CC-BY-4.0 (data)",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "maintainer": {
+    "name": "NoLimitsAI",
+    "url": "https://nolimitsai.net",
+    "commercial_interest": true,
+    "disclosure": "Maintained from NoLimitsAI's public catalog. NoLimitsAI is a commercial provider included in this data; inclusion is not independent endorsement."
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "recorded_at": "2026-12-23",
+  "method": "Verbatim byte copies taken at package build time (2026-12-23). The package reads these local files at import time and never fetches data at runtime.",
+  "verification_note": "Hashes and byte sizes below were computed from the copied bytes in this directory. They match the campaign inputs under ../../data at copy time. data/workload-costs.json embeds source_graph_sha256, which equals the sha256 of data/graph.json in this directory, preserving the derivation link.",
+  "upstream_chain": [
+    {
+      "step": 1,
+      "artifact": "public catalog snapshot (first-party, NoLimitsAI)",
+      "url": "https://nolimitsai.net/models.json",
+      "sha256": "ce7e7c24e98435c81dc1893b51f333f695b14adb3b6b95f84e24fada59df6944",
+      "captured_at": "2026-12-23",
+      "recorded_in": "graph.json -> source.sha256"
+    },
+    {
+      "step": 2,
+      "artifact": "normalized model graph",
+      "file": "data/graph.json",
+      "sha256": "914aee2b24593c01cca4bd71db1dff3f25d55184d1411709118ce6f33eb197e0",
+      "bytes": 52786,
+      "derived_from": "step 1 via first-party public catalog normalization (see ../METHODOLOGY.md)"
+    },
+    {
+      "step": 3,
+      "artifact": "illustrative workload-cost estimates",
+      "file": "data/workload-costs.json",
+      "sha256": "cb96d663ff058f4bb061c748c2e39c53816e4c881039a9cdfd2f40564a0b33e6",
+      "bytes": 172155,
+      "derived_from": "step 2 arithmetic; its embedded source_graph_sha256 equals the step 2 hash"
+    }
+  ],
+  "files": [
+    {
+      "path": "data/graph.json",
+      "bytes": 52786,
+      "sha256": "914aee2b24593c01cca4bd71db1dff3f25d55184d1411709118ce6f33eb197e0",
+      "copied_from": "../../data/graph.json"
+    },
+    {
+      "path": "data/workload-costs.json",
+      "bytes": 172155,
+      "sha256": "cb96d663ff058f4bb061c748c2e39c53816e4c881039a9cdfd2f40564a0b33e6",
+      "copied_from": "../../data/workload-costs.json"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: >-
+  If you use this catalog or its workload-cost estimates, please cite it as
+  below. Code is licensed MIT (see LICENSE-CODE); data is licensed CC-BY-4.0
+  (see LICENSE-DATA). NoLimitsAI is a commercial provider included in the
+  data; citation of this dataset is not an independent endorsement.
+title: >-
+  nolimitsai-model-catalog: NoLimitsAI public model catalog and illustrative
+  workload-cost estimates
+abstract: >-
+  Read-only, zero-dependency distribution of the NoLimitsAI public model
+  catalog (49 models with pricing tiers, capabilities, and evidence pointers)
+  and precomputed per-request cost estimates across six illustrative workload
+  scenarios (294 estimates), plus a pure calculator that reproduces them from
+  the bundled pricing tiers. Estimates are arithmetic projections from public
+  rates, not observed bills. Maintained by NoLimitsAI (commercial interest
+  disclosed); inclusion is not independent endorsement.
+type: dataset
+authors:
+  - name: NoLimitsAI
+    alias: NoLimitsAI public catalog maintainers
+    affiliation: NoLimitsAI
+date-released: "2026-12-23"
+version: "1.0.0"
+license: CC-BY-4.0
+keywords:
+  - large-language-models
+  - model-catalog
+  - llm-pricing
+  - workload-cost-estimates
+  - readonly-data
+license-url: https://creativecommons.org/licenses/by/4.0/
+url: https://nolimitsai.net
